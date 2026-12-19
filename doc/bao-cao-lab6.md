@@ -4,11 +4,11 @@ Ho ten: Nguyenthihuynhnhu  MSSV: 77482503644
 
 ## Buoc 1 - Tong hop nhanh bang Yosys
 
-- Thong bao loi/canh bao cua Yosys truoc khi sua:
-- Dong RTL sai va cach sua:
-- Vi sao smoke test va tb_mul16 van PASS voi ban loi:
-- Sau khi sua - tong so cell (Number of cells):
-- Sau khi sua - so flip-flop ($_DFF_...) / so latch ($_DLATCH_...):
+- Thong bao loi/canh bao cua Yosys truoc khi sua:Latch inferred for signal tong.
+- Dong RTL sai va cach sua:Doi if (mplier[0]) tong = acc + mcand; thanh tong = acc + mcand;
+- Vi sao smoke test va tb_mul16 van PASS voi ban loi:Tong chi duoc su dung khi mplier[0] = 1.
+- Sau khi sua - tong so cell (Number of cells):364
+- Sau khi sua - so flip-flop ($_DFF_...) / so latch ($_DLATCH_...):87 / 0
 
 ## Buoc 3 - Chay flow
 
