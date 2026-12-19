@@ -39,12 +39,12 @@ Thu chu ky ngan (CLOCK_PERIOD =  ns):
 
 ## Buoc 5 - Layout
 
-- Kich thuoc die (um x um):
-- Mo ta ngan: cell dat o dau, duong nguon, cay clock:
+- Kich thuoc die (um x um):113.935 x 124.655
+- Mo ta ngan: cell dat o dau, duong nguon, cay clock:Day kim loai chay ngang va doc. Cac chan I/O nam doc bien die.
 
 ## Buoc 6 - DRC va LVS
 
-- So loi DRC Magic:
-- So loi DRC KLayout:
-- Dong ket luan cua Netgen LVS:
-- So vi pham antenna:
+- So loi DRC Magic:0
+- So loi DRC KLayout:0
+- Dong ket luan cua Netgen LVS:Circuits match uniquely.
+- So vi pham antenna:0
