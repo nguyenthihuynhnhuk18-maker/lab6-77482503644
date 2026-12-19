@@ -27,14 +27,16 @@ Ho ten: Nguyenthihuynhnhu  MSSV: 77482503644
 | Hold worst slack (ns) | 0.1033|
 | So vi pham setup / hold | 0 / 0|
 
-Thu chu ky ngan (CLOCK_PERIOD =  ns):
+Thu chu ky ngan (CLOCK_PERIOD = 3 ns):
 
 | Chi so | Gia tri |
 |---|---|
-| Setup worst slack (ns) | |
-| So vi pham setup | |
-| Goc PVT xau nhat (setup) | |
-
+| Setup worst slack (ns) | -2.7164|
+| So vi pham setup | 256|
+| Goc PVT xau nhat (setup) | max_ss_100C_1v60|
+- So cell tang tu 735 len 840 (14.3%).
+- Dien tich cell tang tu 5793.06 len 7100.56 um^2 (22.6%).
+- Flow tang dien tich de cai thien timing, nhung setup slack van am.
 - Tan so toi da uoc luong (MHz):148.9
 
 ## Buoc 5 - Layout
